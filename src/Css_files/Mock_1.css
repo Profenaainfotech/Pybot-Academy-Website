@@ -1,0 +1,260 @@
+
+.mock-container {
+  font-family: 'Poppins', sans-serif;
+  padding: 2rem 1rem 2rem 8rem; 
+  max-width: 100%;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #f8f9fa;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+
+.mock-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 1rem 0 0.5rem;
+  color: #222;
+}
+
+.mock-description {
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.6;
+  max-width: 700px;
+}
+
+
+.mock-enroll-wrapper {
+  margin-top: 1.5rem;
+}
+
+.mock-enroll-btn {
+  background-color: black;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.mock-enroll-btn:hover {
+  background-color: blueviolet;
+}
+
+
+.mock-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); 
+  display: flex;
+  justify-content: flex-start; 
+  align-items: flex-start;   
+  padding: 20px;
+  z-index: 1000;
+}
+
+
+.mock-form-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  animation: slideInFromLeft 0.5s ease-out;
+}
+
+@keyframes slideInFromLeft {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.mock-close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 1.2rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #555;
+}
+
+.mock-form-title {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+.mock-form-input {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.mock-textarea-large {
+  height: 100px;
+}
+
+.mock-submit-btn {
+  background-color: blueviolet;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.mock-submit-btn:hover {
+  background-color: black;
+}
+
+@media (max-width: 768px) {
+  .mock-title {
+    font-size: 1.5rem;
+  }
+
+  .mock-description {
+    font-size: 1rem;
+  }
+
+  .mock-form-container {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  .mock-container {
+    padding-left: 2rem;
+    padding-right: 1rem;
+  }
+
+  .mock-title {
+    font-size: 1.6rem;
+  }
+
+  .mock-description {
+    font-size: 1rem;
+  }
+
+  .mock-form-container {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 426px) {
+  .mock-container {
+    padding-left: 1.5rem;
+    padding-right: 1rem;
+  }
+
+  .mock-title {
+    font-size: 1.4rem;
+  }
+
+  .mock-description {
+    font-size: 0.95rem;
+  }
+
+  .mock-form-input,
+  .mock-submit-btn {
+    font-size: 0.95rem;
+    padding: 0.6rem;
+  }
+
+  .mock-enroll-btn {
+    padding: 0.6rem 1rem;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 376px) {
+  .mock-container {
+    padding-left: 1.2rem;
+  }
+
+  .mock-title {
+    font-size: 1.3rem;
+  }
+
+  .mock-description {
+    font-size: 0.9rem;
+  }
+
+  .mock-form-container {
+    padding: 15px;
+  }
+}
+
+
+@media (max-width: 322px) {
+  .mock-container {
+    padding-left: 1rem;
+  }
+
+  .mock-title {
+    font-size: 1.2rem;
+  }
+
+  .mock-description {
+    font-size: 0.85rem;
+  }
+
+  .mock-form-input,
+  .mock-submit-btn {
+    font-size: 0.85rem;
+    padding: 0.5rem;
+  }
+
+  .mock-enroll-btn {
+    font-size: 0.85rem;
+    padding: 0.5rem 0.8rem;
+  }
+}
+.mock-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  padding: 20px;
+  z-index: 1000;
+}
+.mock-form-container {
+  position: relative;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  animation: slideInFromLeft 0.5s ease-out;
+}

@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* ===== HERO SECTION ===== */
+.intern-card-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 8%;
+  gap: 40px;
+  background: linear-gradient(135deg, #f8fafc, #eef6ff);
+  min-height: 80vh;
+  flex-wrap: wrap;
+}
+
+/* ===== TEXT SECTION ===== */
+.intern-card-text {
+  flex: 1;
+  max-width: 550px;
+}
+
+/* SUBTITLE */
+.intern-card-subtitle {
+  font-size: 14px;
+  color: blueviolet;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+/* TITLE */
+.intern-card-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+/* DESCRIPTION */
+.intern-card-description {
+  font-size: 16px;
+  color: #475569;
+  line-height: 1.7;
+}
+
+/* ===== IMAGE SECTION ===== */
+.intern-card-image-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+/* IMAGE */
+.intern-card-image {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== HOVER EFFECT ===== */
+.intern-card-image:hover {
+  transform: scale(1.03);
+  transition: 0.4s ease;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* TABLET */
+@media (max-width: 992px) {
+  .intern-card-container {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 6%;
+  }
+
+  .intern-card-title {
+    font-size: 32px;
+  }
+
+  .intern-card-text {
+    max-width: 100%;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 576px) {
+  .intern-card-container {
+    padding: 50px 15px;
+  }
+
+  .intern-card-title {
+    font-size: 26px;
+  }
+
+  .intern-card-description {
+    font-size: 14px;
+  }
+
+  .intern-card-image {
+    max-width: 100%;
+  }
+}

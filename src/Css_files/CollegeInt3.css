@@ -1,0 +1,104 @@
+/* ================= SECTION ================= */
+.adv-section {
+  padding: 80px 20px;
+  background: #f8f9fc;
+  text-align: center;
+}
+
+/* ================= TITLE ================= */
+.adv-title {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #222;
+}
+
+/* ================= GRID ================= */
+.adv-grid {
+  max-width: 1100px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* ================= CARD ================= */
+.adv-card {
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 15px;
+
+  box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  transition: 0.3s;
+}
+
+/* ICON */
+.adv-card span {
+  font-size: 28px;
+  color: blueviolet;
+  margin-bottom: 15px;
+}
+
+/* TEXT */
+.adv-card p {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* HOVER */
+.adv-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+  background: blueviolet;
+  color: wheat;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .adv-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .adv-title {
+    font-size: 28px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .adv-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .adv-title {
+    font-size: 24px;
+  }
+
+  .adv-card {
+    padding: 25px 15px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 426px) {
+  .adv-section {
+    padding: 60px 15px;
+  }
+
+  .adv-title {
+    font-size: 20px;
+  }
+
+  .adv-card p {
+    font-size: 14px;
+  }
+}

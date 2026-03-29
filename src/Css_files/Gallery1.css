@@ -1,0 +1,145 @@
+/* ===== SECTION ===== */
+.admission-gallery {
+  padding: 70px 5%;
+  background: linear-gradient(180deg, #f8fafc, #ffffff);
+  text-align: center;
+}
+
+/* ===== HEADING ===== */
+.gallery-heading {
+  font-size: 34px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+.gallery-subtext {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 50px;
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+/* ===== GRID ===== */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 28px;
+}
+
+/* ===== CARD ===== */
+.gallery-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  cursor: pointer;
+  background: #000;
+}
+
+/* ===== IMAGE ===== */
+.gallery-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+/* ZOOM EFFECT */
+.gallery-card:hover img {
+  transform: scale(1.12);
+}
+
+/* ===== SHINE EFFECT ✨ ===== */
+.gallery-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.1),
+    rgba(255, 255, 255, 0.4),
+    rgba(255, 255, 255, 0.1)
+  );
+  transform: skewX(-25deg);
+}
+
+/* Animate shine on hover */
+.gallery-card:hover::before {
+  animation: shine 0.9s forwards;
+}
+
+@keyframes shine {
+  100% {
+    left: 125%;
+  }
+}
+
+/* ===== OVERLAY ===== */
+.gallery-overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 18px;
+  background: linear-gradient(to top, rgba(0,0,0,0.75), transparent);
+  color: #fff;
+  opacity: 0;
+  transition: 0.4s ease;
+}
+
+.gallery-card:hover .gallery-overlay {
+  opacity: 1;
+}
+
+/* TEXT */
+.gallery-overlay span {
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+/* ===== HOVER SHADOW ===== */
+.gallery-card:hover {
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .gallery-heading {
+    font-size: 28px;
+  }
+
+  .gallery-card img {
+    height: 240px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .gallery-heading {
+    font-size: 24px;
+  }
+
+  .gallery-subtext {
+    font-size: 14px;
+  }
+
+  .gallery-card img {
+    height: 200px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 400px) {
+  .gallery-card img {
+    height: 180px;
+  }
+}

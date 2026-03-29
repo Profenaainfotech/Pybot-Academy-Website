@@ -1,0 +1,57 @@
+.banner-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+    background: blueviolet!important;
+    color: white;
+    font-family: Arial, sans-serif;
+    animation: fadeIn 1.5s ease-in-out;
+  }
+  
+  .banner-text {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .banner-button {
+    background-color: gray!important;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+  }
+  
+  .banner-button:hover {
+    transform: scale(1.1);
+    background-color: darkorange;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .banner-text {
+      font-size: 20px;
+    }
+    .banner-button {
+      font-size: 16px;
+      padding: 8px 16px;
+    }
+  }
+  

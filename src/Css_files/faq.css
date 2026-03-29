@@ -1,0 +1,157 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap");
+
+.faq-section {
+  background: #eaf4fc;
+  padding: 50px 5%;
+  text-align: center;
+   
+}
+.faq-container,
+.faq-category,
+.faq-category-title,
+.faq-item,
+.faq-question,
+.faq-answer {
+  text-align: left;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+
+.faq-title {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.faq-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.faq-category {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  width: 45%;
+  min-width: 300px;
+  transition: all 0.3s ease-in-out;
+}
+
+.faq-item {
+  border-bottom: 1px solid #ddd;
+  padding: 15px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: bold;
+}
+
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.faq-item.open .faq-question {
+  color: black;
+}
+
+.faq-answer {
+  font-size: 16px;
+  color: #444;
+  font-weight: normal;
+  margin-top: 10px;
+  animation: slideDown 0.3s ease-in-out;
+}
+
+.arrow {
+  font-size: 18px;
+  font-weight: bold;
+  transition: transform 0.3s;
+}
+
+.faq-item.open .arrow {
+  transform: rotate(180deg);
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+@media (max-width: 768px) {
+  .faq-container {
+    flex-direction: column;
+  }
+
+  .faq-category {
+    width: 100%;
+  }
+
+  .faq-title {
+    font-size: 28px;
+  }
+}
+@media (max-width: 322px) {
+  .faq-section {
+    padding: 0px;
+  }
+
+  .faq-title {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .faq-category-title {
+    font-size: 16px;
+    margin-top: 15px;
+    text-align: center;
+  }
+
+  .faq-item {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+  }
+
+  .faq-answer {
+    font-size: 13px;
+    margin-top: 5px;
+  }
+
+  .arrow {
+    font-size: 14px;
+    margin-left: 10px;
+  }
+}

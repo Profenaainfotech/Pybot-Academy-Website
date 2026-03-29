@@ -1,0 +1,126 @@
+.da-about{
+  padding:100px 20px;
+   background:linear-gradient(135deg,#eef3ff,#f7f9ff);
+   
+}
+
+.da-about-container{
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  gap:60px;
+}
+
+/* LEFT */
+
+.da-about-left{
+  flex:1;
+}
+
+.da-tag{
+  display:inline-block;
+  background:#eef2ff;
+  color:#5b7cff;
+  padding:6px 14px;
+  border-radius:20px;
+  font-size:14px;
+  margin-bottom:15px;
+}
+
+.da-about-left h2{
+  font-size:36px;
+  margin-bottom:20px;
+}
+
+.da-about-left p{
+  color:#555;
+  line-height:1.7;
+  margin-bottom:15px;
+}
+
+/* POINTS */
+
+.da-about-points{
+  margin-top:20px;
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+  font-size:14px;
+  color:#333;
+}
+
+/* RIGHT */
+
+.da-about-right{
+  flex:1;
+  position:relative;
+}
+
+/* IMAGE */
+
+.da-img-box img{
+  width:100%;
+  border-radius:12px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* FLOATING CARDS */
+
+.da-floating-card{
+  position:absolute;
+  background:white;
+  padding:10px 15px;
+  border-radius:8px;
+  font-size:13px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  font-weight:500;
+}
+
+.card1{
+  top:10%;
+  left:-20px;
+}
+
+.card2{
+  bottom:20%;
+  right:-20px;
+}
+
+.card3{
+  bottom:-10px;
+  left:20%;
+}
+
+/* ================= */
+/* RESPONSIVE */
+/* ================= */
+
+@media(max-width:1000px){
+
+.da-about-container{
+flex-direction:column;
+}
+
+.da-about-right{
+margin-top:40px;
+}
+
+}
+
+@media(max-width:600px){
+
+.da-about-left h2{
+font-size:28px;
+}
+
+.da-about-points{
+grid-template-columns:1fr;
+}
+
+.da-floating-card{
+font-size:12px;
+padding:8px 10px;
+}
+
+}

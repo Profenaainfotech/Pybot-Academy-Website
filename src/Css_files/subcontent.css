@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Playfair Display', serif;
+}
+
+.about-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 5%;
+    background: #fff;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    width: 100%;
+}
+
+.about-content {
+    max-width: 50%;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.about-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.logo {
+    width: 40px; 
+    height: auto;
+    animation: logoFadeIn 2s ease-in-out, logoPulse 3s infinite alternate;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease-in-out;
+}
+
+
+
+@keyframes logoFadeIn {
+    0% { 
+        opacity: 0; 
+        transform: scale(0.5); 
+    }
+    100% { 
+        opacity: 1; 
+        transform: scale(1); 
+    }
+}
+
+
+@keyframes logoPulse {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.1); }
+}
+
+
+
+.about-heading {
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.about-heading span {
+    font-style: italic;
+}
+
+.about-text {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.about-badge {
+    background: #ffcc29;
+    padding: 10px 15px;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif; /* Matching to logo */
+    color: #333;
+    display: inline-block;
+    border-radius: 5px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease-in-out;
+}
+
+.about-badge:hover {
+    transform: scale(1.1);
+}
+
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.feature {
+    display: flex;
+    font-family: 'Playfair Display', serif; /* Elegant and attractive font */
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    transition: color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+.feature:hover {
+    color: #ff9900;
+    transform: translateX(5px);
+}
+.feature span {
+    background: #ffcc29;
+    color: black;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.feature span {
+    background: #ffcc29;
+    color: black;
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif; /* Stylish font */
+    padding: 10px 14px;
+    border-radius: 50%;
+    margin-right: 10px;
+    display: inline-block;
+    transition: all 0.4s ease-in-out;
+    animation: bounce 1.5s infinite alternate;
+}
+
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-5px); }
+}
+
+.feature span:hover {
+    background: #e6b800;
+    transform: scale(1.2) rotate(10deg);
+}
+
+
+.discover-btn {
+    background: blueviolet !important;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.discover-btn:hover {
+    background: #e6b800;
+}
+
+.discover-btn {
+    background: #ffcc29;
+    border: none;
+    padding: 12px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif; 
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    border-radius: 5px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+
+}
+
+.discover-btn:hover {
+    background: #e6b800;
+    transform: scale(1.1);
+}
+
+
+.about-image img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-content {
+        max-width: 100%;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        max-width: 100%;
+    }
+}

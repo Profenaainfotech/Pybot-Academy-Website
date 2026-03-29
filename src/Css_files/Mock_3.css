@@ -1,0 +1,101 @@
+.mock3-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 0;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #f5f6f8;
+  }
+  
+  .mock3-image-container {
+    flex: 1 1 50%;
+    text-align: center;
+    padding: 0 20px;
+  }
+  
+  .mock3-image {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+  }
+  
+  .mock3-content {
+    flex: 1 1 50%;
+    padding-left: 0;
+    padding-left: 150px;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .mock3-heading {
+    font-size: 2.5rem;
+    color: #000;
+    margin-bottom: 20px;
+  }
+  
+  .mock3-description {
+    font-size: 1.1rem;
+    color: #444;
+    margin-bottom: 30px;
+    line-height: 1.6;
+  }
+  
+  .mock3-buttons {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  
+  .mock3-btn {
+    padding: 12px 24px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .mock3-btn:hover {
+    background-color: blueviolet;
+  }
+  
+  @media (max-width: 768px) {
+    .mock3-wrapper {
+      flex-direction: column;
+      padding: 30px 20px;
+    }
+  
+    .mock3-image-container {
+      padding: 0;
+    }
+  
+    .mock3-image {
+      max-width: 320px;
+    }
+  
+    .mock3-content {
+      padding: 0;
+      text-align: center;
+      align-items: center;
+    }
+  
+    .mock3-buttons {
+      flex-direction: column;
+      gap: 12px;
+      align-items: center;
+    }
+  }
+  .mock3-image {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  }
+  

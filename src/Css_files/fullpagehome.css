@@ -1,0 +1,297 @@
+/* ================= OVERLAY ================= */
+.enrollment-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 999999; /* 🔥 FIXED */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Overlay Styling */
+.enroll-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 999999; /* 🔥 FIXED */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ================= FORM ================= */
+.enroll-form-container {
+  background-color: blueviolet !important;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  width: 90%;
+  max-width: 400px;
+  position: relative;
+  z-index: 1000000; /* 🔥 FIXED */
+  box-sizing: border-box;
+  margin-top: 60px;
+}
+
+/* Close Button */
+.enroll-close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Title */
+.enroll-form-title {
+  text-align: center;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* Inputs */
+.enroll-form-input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: none;
+  font-size: 16px;
+}
+
+.enroll-textarea-large {
+  height: 100px;
+}
+
+/* Button */
+.enroll-submit-btn {
+  width: 100%;
+  background: black !important;
+  color: white;
+  padding: 12px;
+  border-radius: 5px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.enroll-submit-btn:hover {
+  background-color: gray !important;
+}
+
+/* ================= BODY LOCK ================= */
+body.popup-open {
+  overflow: hidden;
+}
+
+/* 🔥 BLOCK ALL BACKGROUND INTERACTION */
+body.popup-open *:not(.enroll-overlay):not(.enroll-overlay *) {
+  pointer-events: none;
+}
+
+/* ================= NAVBAR SAFE ================= */
+.navbar {
+  position: relative;
+  z-index: 1000;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .enroll-form-container {
+    margin-top: 110px;
+  }
+}
+
+@media (max-width: 768px) {
+  .enroll-form-container {
+    margin-top: 70px !important;
+    padding: 1.5rem;
+  }
+
+  .enroll-form-title {
+    font-size: 1.4rem;
+  }
+
+  .enroll-form-input,
+  .enroll-submit-btn {
+    font-size: 15px;
+  }
+
+  .enroll-textarea-large {
+    height: 90px;
+  }
+}
+
+@media (max-width: 426px) {
+  .enroll-form-container {
+    padding: 1.2rem;
+    margin-top: 5px !important;
+  }
+
+  .enroll-form-title {
+    font-size: 1.3rem;
+  }
+
+  .enroll-form-input {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .enroll-submit-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 376px) {
+  .enroll-form-container {
+    padding: 1rem;
+    margin-top: 6px;
+  }
+
+  .enroll-form-title {
+    font-size: 1.2rem;
+  }
+
+  .enroll-form-input {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .enroll-submit-btn {
+    font-size: 13px;
+    padding: 9px;
+  }
+}
+
+@media (max-width: 320px) {
+  .enroll-form-container {
+    padding: 0.8rem;
+    transform: scale(0.95);
+    margin-top: -10px !important;
+    margin-left: -1px;
+  }
+
+  .enroll-form-title {
+    font-size: 1rem;
+  }
+
+  .enroll-form-input {
+    font-size: 12px;
+    padding: 6px;
+  }
+
+  .enroll-submit-btn {
+    font-size: 12px;
+    padding: 8px;
+  }
+}
+
+/* ================= SECOND FORM (UNCHANGED STYLE) ================= */
+.enrollment-form-container {
+  background-color: blueviolet !important;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  width: 90%;
+  max-width: 500px;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.enrollment-close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.enrollment-form-title {
+  text-align: center;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.enrollment-form-input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: none;
+  font-size: 16px;
+}
+
+.enrollment-textarea-large {
+  height: 100px;
+}
+
+.enrollment-submit-btn {
+  width: 100%;
+  background: black;
+  color: white;
+  padding: 12px;
+  border-radius: 5px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ================= WHATSAPP LEFT ================= */
+.whatsapp-icon {
+  position: fixed;
+  bottom: 33px;
+  left: 20px; /* 🔥 moved left */
+  right: auto;
+
+  width: 60px;
+  height: 60px;
+  background-color: #25D366;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.whatsapp-icon-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive WhatsApp */
+@media (max-width:1024px){
+  .whatsapp-icon {
+    bottom: 30px;
+    left: 20px;
+    right: auto;
+  }
+}
+
+@media (max-width:768px){
+  .whatsapp-icon {
+    bottom: 33px !important;
+    left: 20px;
+    right: auto;
+  }
+}
+
+@media (max-width:426px){
+  .whatsapp-icon {
+    bottom: 20px !important;
+    left: 20px;
+    right: auto;
+  }
+}

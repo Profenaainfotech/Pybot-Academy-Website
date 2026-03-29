@@ -1,0 +1,117 @@
+.da-features-new{
+  padding:100px 20px;
+   background:linear-gradient(135deg,#eef3ff,#f7f9ff);
+   margin-top: -80px;
+}
+
+.da-features-container{
+  max-width:1200px;
+  margin:auto;
+}
+
+/* HEADER */
+
+.da-features-header{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.da-features-header h2{
+  font-size:36px;
+  margin-bottom:10px;
+}
+
+.da-features-header p{
+  color:#666;
+}
+
+/* GRID */
+
+.da-features-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+/* CARD */
+
+.da-feature-card{
+  position:relative;
+  overflow:hidden;
+  border-radius:12px;
+  cursor:pointer;
+}
+
+.da-feature-card img{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+  transition:0.4s;
+}
+
+/* OVERLAY */
+
+.da-overlay{
+  position:absolute;
+  bottom:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+  color:white;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  padding:20px;
+  opacity:0;
+  transition:0.4s;
+}
+
+/* HOVER EFFECT */
+
+.da-feature-card:hover img{
+  transform:scale(1.1);
+}
+
+.da-feature-card:hover .da-overlay{
+  opacity:1;
+}
+
+/* TEXT */
+
+.da-overlay h3{
+  margin-bottom:8px;
+}
+
+.da-overlay p{
+  font-size:14px;
+  line-height:1.5;
+}
+
+/* ================= */
+/* RESPONSIVE */
+/* ================= */
+
+@media(max-width:1000px){
+
+.da-features-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:600px){
+
+.da-features-grid{
+grid-template-columns:1fr;
+}
+
+.da-features-header h2{
+font-size:28px;
+}
+
+.da-feature-card img{
+height:220px;
+}
+
+}

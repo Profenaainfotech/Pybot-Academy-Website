@@ -1,0 +1,80 @@
+
+.vi-section {
+     background:linear-gradient(135deg,#eef3ff,#f7f9ff);
+    padding: 80px 20px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .vi-animate {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  .vi-header h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #333;
+  }
+  
+  .vi-highlight {
+    color: blueviolet;
+  }
+  
+  .vi-header p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 50px;
+  }
+  
+  .vi-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  .vi-card {
+    background: #ffffff;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 30px 25px;
+    width: 300px;
+    max-width: 90%;
+    transition: transform 0.4s ease;
+  }
+  
+  .vi-card:hover {
+    transform: translateY(-10px);
+  }
+  
+  .vi-card h3 {
+    color: blueviolet;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+  }
+  
+  .vi-card p {
+    font-size: 1rem;
+    color: #444;
+  }
+  @media (max-width: 768px) {
+    .vi-header h2 {
+      font-size: 1.8rem;
+    }
+  
+    .vi-header p {
+      font-size: 1rem;
+    }
+  
+    .vi-cards {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+  

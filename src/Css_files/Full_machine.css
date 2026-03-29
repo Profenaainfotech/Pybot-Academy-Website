@@ -1,0 +1,147 @@
+
+ 
+  
+  .whatsapp-icon {
+    position: fixed;
+    bottom: 30px;
+    left: 20px;
+    background-color: #25D366;
+    padding: 10px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .whatsapp-icon:hover {
+    transform: scale(1.1);
+  }
+
+  .blur-background > *:not(.overlay) {
+    filter: blur(3px);
+    transition: filter 0.3s ease-in-out;
+  }
+  
+ 
+  @media (max-width: 768px) {
+    .whatsapp-icon {
+      bottom: 15px;
+      left: 15px;
+      padding: 8px;
+    }
+  }
+
+  /* ===== BLUR BACKGROUND ===== */
+.blur-background {
+  filter: blur(5px);
+  transition: 0.3s ease;
+}
+
+/* ===== OVERLAY ===== */
+.overlay {
+  position: fixed;
+  top: 80px; /* navbar height */
+  left: 0;
+  width: 100%;
+  height: calc(100vh - 80px);
+
+  background: rgba(0, 0, 0, 0.5);
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding: 20px 10px;
+  overflow-y: auto;
+  z-index: 999;
+}
+
+/* ===== FORM ===== */
+.form-container {
+  width: 100%;
+  max-width: 340px;
+  background: blueviolet;
+
+  padding: 18px;
+  border-radius: 10px;
+
+  margin-top: 10px;
+
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+
+  animation: popupSlide 0.3s ease;
+  position: relative;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes popupSlide {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ===== TEXT ===== */
+.form-title {
+  text-align: center;
+  color: white;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+/* ===== INPUT ===== */
+.form-input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: none;
+  font-size: 13px;
+}
+
+.textarea-large {
+  height: 70px;
+}
+
+/* ===== BUTTON ===== */
+.submit-btn {
+  width: 100%;
+  padding: 9px;
+  background: black;
+  color: white;
+  border-radius: 5px;
+  border: none;
+}
+
+.submit-btn:hover {
+  background: gray;
+}
+
+/* ===== CLOSE BUTTON ===== */
+.close-btn {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  color: white;
+  background: none;
+  border: none;
+  font-size: 16px;
+}
+
+/* ===== SUCCESS ===== */
+.success-message-top {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: green;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  z-index: 10000;
+}

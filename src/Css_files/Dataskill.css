@@ -1,0 +1,109 @@
+/* ================= CONTAINER ================= */
+.dataskill-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  /* 🔥 MORE PADDING */
+  padding: 100px 20px;
+
+  background: blueviolet;
+  color: white;
+  font-family: Arial, sans-serif;
+
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* ================= TEXT ================= */
+.dataskill-text {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* SUBTEXT */
+.dataskill-subtext {
+  font-size: 18px;
+  max-width: 600px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #eee;
+}
+
+/* ================= BUTTON ================= */
+.dataskill-button {
+  background-color: gray;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+
+  padding: 12px 28px;
+  border: none;
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+/* hover */
+.dataskill-button:hover {
+  transform: scale(1.1);
+  background-color: darkorange;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .dataskill-container {
+    padding: 80px 20px;
+  }
+
+  .dataskill-text {
+    font-size: 22px;
+  }
+
+  .dataskill-subtext {
+    font-size: 16px;
+  }
+
+  .dataskill-button {
+    font-size: 16px;
+    padding: 10px 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 426px) {
+  .dataskill-container {
+    padding: 60px 15px;
+  }
+
+  .dataskill-text {
+    font-size: 18px;
+  }
+
+  .dataskill-subtext {
+    font-size: 14px;
+  }
+
+  .dataskill-button {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+}

@@ -1,0 +1,339 @@
+/* Blog_sub1.css */
+
+.blog-sub1-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 2rem;
+  margin-top: 80px !important; /* Add space between the navbar and content */
+  animation: fadeIn 1s ease-in-out;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.blog-sub1-breadcrumb a {
+  text-decoration: none;
+  color: inherit; /* Inherits the color from the parent element */
+}
+
+
+ .blog-sub1-content p{
+  color: #555!important;
+ } 
+  .blog-sub1-image-section {
+    flex: 1 1 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem;
+  }
+  
+  .blog-sub1-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  .blog-sub1-text-section {
+    flex: 1 1 500px;
+    padding: 1rem;
+    text-align: left;
+  }
+  
+  .blog-sub1-text-section h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    line-height: 1.3;
+    margin-bottom: 1.5rem;
+  }
+  
+  .blog-sub1-breadcrumb {
+    background-color: #f7f7f9;
+    padding: 0.75rem 1.5rem;
+    border-radius: 10px;
+    font-size: 1rem;
+    color: #555 !important;
+  }
+  
+  .blog-sub1-breadcrumb .divider {
+    margin: 0 0.5rem;
+    color: #999 !important;
+  }
+  
+  .blog-sub1-breadcrumb .current {
+    font-weight: 600;
+    color: #222 !important;
+  }
+  
+  /* Animation */
+
+
+.fade-in {
+  animation: fadeIn 1s ease-in-out forwards; /* <-- 'forwards' retains the end state */
+}
+
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .blog-sub1-container {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .blog-sub1-text-section h1 {
+      font-size: 2rem;
+    }
+  
+    .blog-sub1-breadcrumb {
+      font-size: 0.9rem;
+    }
+  }
+  /* blog_sub1.css */
+
+/* Add animation for font size and center the text */
+.blog-sub1-content {
+  text-align: center;
+  animation: increaseFontSize 2s ease-in-out;
+  margin: 20px;
+}
+
+.blog-sub1-content h2 {
+  font-size: 54px;
+  animation: increaseFontSize 2s ease-in-out;
+}
+
+.blog-sub1-content p,
+.blog-sub1-content ul {
+  font-size: 26px;
+  animation: increaseFontSize 2s ease-in-out;
+  margin: 0 auto;
+  max-width: 800px;
+  line-height: 1.6;
+}
+
+.blog-sub1-content ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.blog-sub1-content li {
+  padding: 10px 0;
+}
+
+
+@media (max-width: 1025px) {
+  .blog-sub1-container {
+    flex-direction: row;
+    padding: 1rem;
+  }
+
+  .blog-sub1-text-section h1 {
+    font-size: 1.8rem;
+  }
+
+  .blog-sub1-content h2 {
+    font-size: 40px;
+  }
+
+  .blog-sub1-content p,
+  .blog-sub1-content ul {
+    font-size: 20px;
+  }
+}
+
+/* For screens 768px and below */
+@media (max-width: 768px) {
+  .blog-sub1-container {
+    flex-direction: column;
+    padding: 1rem;
+  }
+  .blog-sub1-content{
+    margin-top: -300px;
+    margin-left: 20px!important;
+  }
+
+  .blog-sub1-text-section h1 {
+    font-size: 1.6rem;
+  }
+
+  .blog-sub1-content h2 {
+    font-size: 36px;
+  }
+
+  .blog-sub1-content p,
+  .blog-sub1-content ul {
+    font-size: 18px;
+  }
+}
+
+/* For screens 426px and below */
+@media (max-width: 426px) {
+  .blog-sub1-container {
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  .blog-sub1-text-section h1 {
+    font-size: 1.4rem;
+    margin-top: -10px;
+  }
+  .blog-sub1-content{
+    margin-top: -350px;
+    margin-left: 20px!important;
+  }
+
+  .blog-sub1-content h2 {
+    font-size: 32px;
+  }
+
+  .blog-sub1-content p,
+  .blog-sub1-content ul {
+    font-size: 16px;
+  }
+}
+
+/* For screens 376px and below */
+@media (max-width: 376px) {
+  .blog-sub1-container {
+    flex-direction: column;
+    padding: 0.5rem;
+  }
+
+  .blog-sub1-text-section h1 {
+    font-size: 1.2rem;
+  }
+
+  .blog-sub1-content h2 {
+    font-size: 28px;
+  }
+
+  .blog-sub1-content p,
+  .blog-sub1-content ul {
+    font-size: 14px;
+  }
+}
+
+/* For screens 322px and below */
+@media (max-width: 322px) {
+  .blog-sub1-container {
+    flex-direction: column;
+    padding: 0.5rem;
+  }
+  .blog-sub1-content{
+    margin-top: -380px;
+  }
+  .blog-sub1-text-section h1 {
+    font-size: 1rem;
+  }
+
+  .blog-sub1-content h2 {
+    font-size: 24px;
+  }
+
+  .blog-sub1-content p,
+  .blog-sub1-content ul {
+    font-size: 12px;
+  }
+}
+
+/* Blog_sub1.css */
+
+/* Centering the container */
+.blog-sub1-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-start; /* Align items to the start */
+  justify-content: center; /* Center the container */
+  padding: 2rem;
+  animation: fadeIn 1s ease-in-out;
+  max-width: 1200px; /* Max width for large screens */
+  margin: 0 auto; /* Center the container */
+}
+
+/* Ensure image section remains centered */
+.blog-sub1-image-section {
+  flex: 1 1 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 1rem;
+}
+
+/* Text section starts from the left */
+.blog-sub1-text-section {
+  flex: 1 1 500px;
+  padding: 1rem;
+  text-align: left;
+}
+
+.blog-sub1-content {
+  text-align: left; /* Align content to the left */
+  animation: increaseFontSize 2s ease-in-out;
+  margin: 20px;
+  max-width: 900px; /* Ensure content stays within a specific width */
+  padding: 0 20px; /* Add padding to prevent content from being too close to edges */
+  margin: 0 auto; /* Center the content */
+}
+
+/* Animation */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 1s ease-in-out forwards;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .blog-sub1-container {
+    flex-direction: column;
+    text-align: center;
+    padding: 1rem;
+  }
+
+  .blog-sub1-text-section h1 {
+    font-size: 2rem;
+  }
+
+  .blog-sub1-breadcrumb {
+    font-size: 0.9rem;
+  }
+
+  .blog-sub1-content {
+    max-width: 100%; /* Full width on smaller screens */
+    padding: 0 15px;
+  }
+}
+
+@media (max-width: 1025px) {
+  .blog-sub1-container {
+    flex-direction: row;
+    padding: 1rem;
+  }
+
+  .blog-sub1-text-section h1 {
+    font-size: 1.8rem;
+  }
+
+  .blog-sub1-content h2 {
+    font-size: 40px;
+  }
+
+  .blog-sub1-content p,
+  .blog-sub1-content ul {
+    font-size: 20px;
+  }
+}
+
+/* Add other responsive media queries as needed */

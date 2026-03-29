@@ -1,0 +1,86 @@
+/* SECTION */
+.placement3-section {
+  padding: 70px 5%;
+ background: #f8f9fc;
+  text-align: center;
+  color: #050303;
+}
+
+/* HEADING */
+.placement3-heading {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.placement3-subtext {
+  font-size: 15px;
+  margin: 15px 0 40px;
+  opacity: 0.9;
+}
+
+/* GRID */
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+}
+
+/* CARD */
+.stat-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+/* NUMBER */
+.stat-card h3 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* LABEL */
+.stat-card p {
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+/* HOVER */
+.stat-card:hover {
+  transform: translateY(-8px);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* RESPONSIVE */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .placement3-heading {
+    font-size: 26px;
+  }
+
+  .stat-card h3 {
+    font-size: 30px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .placement3-heading {
+    font-size: 22px;
+  }
+
+  .placement3-subtext {
+    font-size: 14px;
+  }
+
+  .stat-card {
+    padding: 20px;
+  }
+
+  .stat-card h3 {
+    font-size: 26px;
+  }
+}

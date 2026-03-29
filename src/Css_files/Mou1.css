@@ -1,0 +1,150 @@
+/* Container */
+.mou1-container {
+  padding: 40px 20px;
+  background-color: whitesmoke !important;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: black;
+  /* min-height: 100vh; */
+  box-sizing: border-box;
+  animation: fadeIn 1.2s ease-in;
+  font-size: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: auto; 
+}
+
+
+/* Header */
+.mou1-header {
+  text-align: center;
+  margin-bottom: 30px;
+  animation: slideDown 1s ease-out;
+}
+
+.mou1-header h1 {
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+/* Content - Flex Center */
+.mou1-content {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  width: 100%;
+}
+
+/* Image */
+.mou1-image {
+  flex: 0 0 auto;
+  display: flex;
+  justify-content: center;
+  margin-right: 0;
+}
+
+.mou1-image img {
+  max-width: 200px;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  animation: zoomIn 1s ease-in-out;
+}
+
+/* Text */
+.mou1-text {
+  flex: 1;
+  max-width: 600px;
+  animation: fadeInRight 1.5s ease-in-out;
+  text-align: left;
+  margin-left: 20px;
+}
+
+.mou1-text h2 {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+.mou1-text ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes fadeInRight {
+  from { transform: translateX(40px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .mou1-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .mou1-image img {
+    max-width: 80%;
+    margin-bottom: 20px;
+  }
+
+  .mou1-text {
+    margin-left: 0;
+    padding: 0 10px;
+    text-align: center;
+  }
+
+  .mou1-header h1 {
+    font-size: 2rem;
+  }
+
+  .mou1-text h2 {
+    font-size: 1.3rem;
+  }
+
+  .mou1-text ul {
+    font-size: 1rem;
+    text-align: left;
+    display: inline-block;
+  }
+}
+
+@media (max-width: 480px) {
+  .mou1-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .mou1-text h2 {
+    font-size: 1.1rem;
+  }
+
+  .mou1-text ul {
+    font-size: 0.95rem;
+    padding-left: 15px;
+  }
+
+  .mou1-image img {
+    max-width: 100%;
+  }
+}

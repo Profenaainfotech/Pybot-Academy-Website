@@ -1,0 +1,19 @@
+.download-btn {
+  display: block;              /* allows margin auto */
+  margin: 30px auto;           /* centers horizontally */
+  
+  background: linear-gradient(135deg, #7b2ff7, #9f6cff);
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.download-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(123, 47, 247, 0.4);
+}

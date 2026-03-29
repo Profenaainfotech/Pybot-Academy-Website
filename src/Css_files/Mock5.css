@@ -1,0 +1,111 @@
+/* SECTION */
+.mock-section {
+  padding: 80px 5%;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  text-align: center;
+}
+
+/* HEADING */
+.mock-heading {
+  font-size: 32px;
+  font-weight: 700;
+  color: #4f46e5;
+}
+
+.mock-subtext {
+  font-size: 15px;
+  color: #555;
+  margin: 15px 0 50px;
+}
+
+/* CARD CONTAINER */
+.mock-cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.mock-card {
+  width: 300px;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 20px;
+  transition: 0.4s;
+  position: relative;
+  overflow: hidden;
+}
+
+/* GRADIENT BORDER EFFECT */
+.mock-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  padding: 2px;
+  background: linear-gradient(135deg, #6366f1, #a855f7);
+  -webkit-mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+/* IMAGE BOX */
+.image-box {
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.image-box img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+/* HOVER EFFECT */
+.mock-card:hover {
+  transform: translateY(-10px) scale(1.02);
+}
+
+.mock-card:hover img {
+  transform: scale(1.1);
+}
+
+/* TEXT */
+.mock-card h4 {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #111;
+}
+
+/* RESPONSIVE */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .mock-heading {
+    font-size: 26px;
+  }
+
+  .mock-card {
+    width: 260px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .mock-heading {
+    font-size: 22px;
+  }
+
+  .mock-subtext {
+    font-size: 14px;
+  }
+
+  .mock-card {
+    width: 100%;
+  }
+}

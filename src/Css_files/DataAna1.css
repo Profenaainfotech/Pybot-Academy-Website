@@ -1,0 +1,170 @@
+/* ================= HERO SECTION ================= */
+.da-hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* 🔥 BLACK + BLUR OVERLAY */
+.da-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5); /* strong dark */
+  backdrop-filter: blur(50px);
+  -webkit-backdrop-filter: blur(50px);
+  z-index: 1;
+}
+
+/* extra darkness */
+.da-overlay::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* ================= CONTAINER ================= */
+.da-hero-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 0 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* ================= CONTENT ================= */
+.da-hero-content {
+  text-align: center;
+  max-width: 750px;
+  color: #fff;
+}
+
+/* TITLE */
+.da-hero-content h1 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+
+.da-hero-content span {
+  color: blueviolet;
+}
+
+/* SUBTITLE */
+.da-subtitle {
+  font-size: 20px;
+  margin: 15px 0;
+  color: #ddd;
+}
+
+/* DESCRIPTION */
+.da-description {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+  color: #f1f1f1;
+}
+
+/* ================= FEATURES ================= */
+.da-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.da-feature-card {
+  padding: 14px 18px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  font-size: 15px;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,0.2);
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.da-feature-card:hover {
+  background: blueviolet;
+  transform: translateY(-4px);
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .da-hero-content h1 {
+    font-size: 42px;
+  }
+
+  .da-description {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .da-hero {
+    height: 85vh;
+  }
+
+  .da-hero-content h1 {
+    font-size: 34px;
+  }
+
+  .da-subtitle {
+    font-size: 16px;
+  }
+
+  .da-description {
+    font-size: 15px;
+  }
+
+  .da-features {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 426px) {
+  .da-hero {
+    height: 75vh;
+  }
+
+  .da-hero-content h1 {
+    font-size: 26px;
+  }
+
+  .da-subtitle {
+    font-size: 14px;
+  }
+
+  .da-description {
+    font-size: 14px;
+  }
+
+  .da-feature-card {
+    font-size: 13px;
+    padding: 12px;
+  }
+}
+
+/* Extra Small */
+@media (max-width: 320px) {
+  .da-hero-content h1 {
+    font-size: 22px;
+  }
+
+  .da-description {
+    font-size: 13px;
+  }
+}

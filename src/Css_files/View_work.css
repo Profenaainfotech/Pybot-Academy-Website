@@ -1,0 +1,87 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+    --primary-color: #6A0DAD; 
+    --secondary-color: #8A2BE2; 
+    --text-light: #ffffff;
+    --bg-dark: #1a1a1a;
+}
+
+.bg-secondary1 {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    padding: 60px 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.text-light {
+    color: var(--text-light);
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+}
+
+h3 {
+    font-weight: 600;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 1.1rem;
+    font-weight: 300;
+}
+
+.btn-primary {
+    background: var(--text-light);
+    color: var(--primary-color);
+    border: none;
+    font-size: 1.2rem;
+    font-weight: 500;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-primary:hover {
+    background: var(--secondary-color);
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+.bx {
+    font-size: 5rem;
+    color: var(--text-light);
+    animation: bounce 1.5s infinite alternate ease-in-out;
+}
+
+
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-10px);
+    }
+}
+
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .col-lg-2, .col-lg-7, .col-lg-3 {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .btn-primary {
+        width: 80%;
+        font-size: 1rem;
+    }
+}

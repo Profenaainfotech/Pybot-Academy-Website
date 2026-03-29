@@ -1,0 +1,97 @@
+/* SECTION */
+.ai5-section {
+  padding: 80px 20px;
+  background:linear-gradient(135deg,#eef3ff,#f7f9ff);
+}
+
+/* CONTAINER */
+.ai5-container {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+/* HEADER */
+.ai5-header {
+  margin-bottom: 40px;
+}
+
+.ai5-header h2 {
+  font-size: 36px;
+  color: #111827;
+}
+
+.ai5-header h2 span {
+  color: blueviolet;
+}
+
+.ai5-header p {
+  color: #6b7280;
+  margin-top: 10px;
+}
+
+/* TABS */
+.ai5-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.ai5-tab {
+  padding: 10px 20px;
+  border-radius: 30px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.ai5-tab:hover {
+  background: blueviolet;
+  color: #fff;
+}
+
+.ai5-tab.active {
+  background: blueviolet;
+  color: #fff;
+  border-color: blueviolet;
+}
+
+/* CONTENT */
+.ai5-content {
+  background: #f3f4f6;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.ai5-content p {
+  font-size: 16px;
+  color: #374151;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .ai5-header h2 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ai5-header h2 {
+    font-size: 26px;
+  }
+
+  .ai5-content {
+    padding: 20px;
+  }
+
+  .ai5-content p {
+    font-size: 14px;
+  }
+}

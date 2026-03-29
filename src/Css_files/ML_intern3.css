@@ -1,0 +1,59 @@
+.internship-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    animation: fadeIn 2s ease-in-out;
+  }
+  
+  .internship-container h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    font-weight: bold;
+  }
+  
+  .internship-section {
+    margin-bottom: 30px;
+  }
+  
+  .internship-section h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+  }
+  
+  .internship-section p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+  }
+  
+  .fade-in {
+    opacity: 0;
+    animation: fadeIn 1.5s ease-in-out forwards;
+  }
+  
+  @keyframes fadeIn {
+    to {
+      opacity: 1;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .internship-container {
+      padding: 10px;
+    }
+  
+    .internship-container h1 {
+      font-size: 26px;
+    }
+  
+    .internship-section h2 {
+      font-size: 18px;
+    }
+  
+    .internship-section p {
+      font-size: 14px;
+    }
+  }
+  

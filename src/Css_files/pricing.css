@@ -1,0 +1,82 @@
+.pricing-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 20px;
+  background: #f5f7fa;
+}
+
+.pricing-card {
+  background: white;
+  width: 300px;
+  border-radius: 20px;
+  padding: 30px 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  opacity: 0;
+  transform: translateY(-100px);
+  transition: all 0.7s ease-out;
+}
+
+.pricing-card.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.pricing-stars {
+  color: #f8b400;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.pricing-review {
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 20px;
+  min-height: 150px;
+}
+
+.pricing-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 10px;
+  display: block;
+}
+
+.pricing-name {
+  font-size: 18px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 5px;
+}
+
+.pricing-role {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.pricing-quote {
+  font-size: 14px;
+  color: blueviolet;
+}
+
+
+@media (max-width: 768px) {
+  .pricing-card {
+    width: 90%;
+  }
+}
+.pricing-card {
+  transition: transform 0.4s ease, box-shadow 1.0s ease;
+  will-change: transform;
+}
+
+.pricing-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+  z-index: 2;
+}

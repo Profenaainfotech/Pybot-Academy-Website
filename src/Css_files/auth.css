@@ -1,0 +1,131 @@
+/* =========================
+   AUTH (LOGIN / REGISTER)
+========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(135deg, #e9eef5, #f7f9fc);
+}
+
+/* Center container */
+.container {
+  width: 360px;
+  max-width: 92%;
+  margin: 100px auto;
+  background: #ffffff;
+  padding: 25px 22px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  text-align: center;
+}
+
+/* Heading */
+.container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Inputs */
+.container input {
+  width: 100%;
+  padding: 11px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+}
+
+.container input:focus {
+  border-color: #007bff;
+}
+
+/* Buttons */
+.container button {
+  width: 100%;
+  padding: 11px;
+  margin-top: 12px;
+  border-radius: 6px;
+  border: none;
+  background: #007bff;
+  color: #ffffff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.container button:hover {
+  background: #0056b3;
+}
+
+/* Links */
+.container p {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.container a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.container a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .container {
+    margin: 70px auto;
+    padding: 22px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    margin: 40px auto;
+    padding: 20px 15px;
+  }
+
+  .container h2 {
+    font-size: 18px;
+  }
+
+  .container input,
+  .container button {
+    font-size: 14px;
+  }
+}
+
+.password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding-right: 45px;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #555;
+  display: flex;
+  align-items: center;
+}
+
+.eye-icon:hover {
+  color: #000;
+}

@@ -1,0 +1,77 @@
+
+.dsc-container {
+    text-align: center;
+    padding: 50px;
+    background: #f9f9f9;
+  }
+  
+  .dsc-title {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 40px;
+  }
+  
+  .dsc-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+  }
+  
+  .dsc-row {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  
+  .dsc-phase {
+    background: white;
+    padding: 30px;
+    width: 270px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .dsc-phase:hover {
+    transform: scale(1.05);
+  }
+  
+  .dsc-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+  }
+  
+  .dsc-phase1 {
+    border-top: 6px solid blue;
+  }
+  
+  .dsc-phase2 {
+    border-top: 6px solid orange;
+  }
+  
+  .dsc-certification {
+    border-top: 6px solid green;
+  }
+  
+  .dsc-phase3 {
+    border-top: 6px solid teal;
+  }
+  
+  .dsc-client {
+    border-top: 6px solid darkcyan;
+  }
+  
+  .dsc-job {
+    border-top: 6px solid navy;
+  }
+  
+  @media (max-width: 768px) {
+    .dsc-row {
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+    }
+  }

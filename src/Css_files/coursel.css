@@ -1,0 +1,106 @@
+
+.recent-work-header h2 {
+    color: #6A0DAD; 
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: relative;
+    display: inline-block;
+}
+
+
+.recent-work-header h2::after {
+    content: "";
+    display: block;
+    width: 50%;
+    height: 4px;
+    background: linear-gradient(90deg, #6A0DAD, #8A2BE2);
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+
+.recent-work {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.recent-work:hover {
+    transform: scale(1.05);
+}
+
+
+.recent-work-img {
+    transition: transform 0.3s ease-in-out;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.recent-work:hover .recent-work-img {
+    transform: scale(1.1);
+}
+
+
+.recent-work-vertical {
+    background: rgba(106, 13, 173, 0.7);
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.recent-work:hover .recent-work-vertical {
+    opacity: 1;
+}
+
+
+.recent-work-content {
+    padding: 20px;
+}
+
+.recent-work-content h3 {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.recent-work-content p {
+    color: #fff;
+    font-size: 1rem;
+}
+
+@media (max-width: 1024px) {
+    .recent-work-header h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .recent-work-header h2 {
+        font-size: 1.8rem;
+    }
+
+    .recent-work-content h3 {
+        font-size: 1.3rem;
+    }
+
+    .recent-work-content p {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 425px) {
+    .recent-work-header h2 {
+        font-size: 1.5rem;
+    }
+
+    .recent-work-content h3 {
+        font-size: 1.2rem;
+    }
+
+    .recent-work-content p {
+        font-size: 0.8rem;
+    }
+}

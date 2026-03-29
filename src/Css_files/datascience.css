@@ -1,0 +1,134 @@
+.about-container {
+    font-family: 'Poppins', sans-serif;
+
+}
+.about-container {
+    max-width: none !important; 
+    width: 100%;
+    /* height: 350px; */
+}
+
+.hero-section {
+    width: 100vw !important; 
+    max-width: 100% !important;
+}
+
+
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("../images/pngtree-tech-robot-hand-business-banner-picture-image_1021220.jpg");
+    background-size: 100% 450px; 
+    background-repeat: no-repeat;
+    background-position: center;
+    
+    
+    width: 100vw; 
+    max-width: 100%;  
+    height: 200px;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+.breadcrumb li:last-child {
+    position: relative;
+    top: 8px; 
+}
+
+
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    animation: slideDown 1s ease-in-out;
+}
+
+.breadcrumb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.breadcrumb li {
+    font-size: 16px;
+    color: white;
+}
+
+.breadcrumb a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s;
+}
+
+.breadcrumb a:hover {
+    color: yellow;
+}
+
+.breadcrumb-icon {
+    margin: 0 8px;
+    width: 12px;
+    height: 12px;
+}
+
+p {
+    color: #ffcc29;
+    font-weight: 500;
+}
+
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+@media (max-width: 768px) {
+    .hero-section {
+        height: 280px;
+    }
+    h1 {
+        font-size: 28px;
+    }
+    .breadcrumb li {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 426px) {
+    .hero-section {
+        height: 240px;
+    }
+    h1 {
+        font-size: 24px;
+    }
+}

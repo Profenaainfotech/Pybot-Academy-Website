@@ -1,0 +1,158 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+html, body, #root {
+  height: 100%;
+  font-family: 'Poppins', sans-serif !important;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  font-family: 'Poppins', sans-serif !important;
+  box-sizing: border-box;
+}
+
+.courses-container {
+    text-align: center;
+    padding: 10px;
+    font-Family: "Poppins, sans-serif" !important;
+    margin-top: 60px;
+  }
+  
+  .title {
+    font-size: 28px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  
+  .bar {
+    width: 5px;
+    height: 20px;
+    background-color: blue;
+    margin-right: 10px;
+  }
+  
+  .courses-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .course-card {
+    position: relative;
+    display: flex;
+    width: 400px;
+    height: 270px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+    border: 2px solid transparent;
+  }
+  
+  .course-card:hover {
+    transform: scale(1.05);
+    border-color: blueviolet;
+  }
+  
+  .course-icon {
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    padding: 10px;
+    color: white;
+  }
+  
+  .course-content {
+    padding: 15px;
+    text-align: left;
+    flex: 1;
+    overflow: hidden;
+  }
+  
+  .course-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  
+  .course-content ul {
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+  }
+  
+  .course-content ul li {
+    font-size: 14px;
+    margin: 5px 0;
+  }
+  
+  .course-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: white;
+    border-radius: 50%;
+    padding: 5px;
+    font-size: 16px;
+  }
+  
+  @media (max-width: 768px) {
+    .courses-grid {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .course-card {
+      width: 90%;
+    }
+  }
+  @media (max-width: 426px) {
+    .title {
+      font-size: 26px;
+    }
+  
+    .course-title {
+      font-size: 18px;
+    }
+  
+    .course-content ul li {
+      font-size: 14px;
+    }
+  }
+  
+  @media (max-width: 376px) {
+    .title {
+      font-size: 24px;
+    }
+  
+    .course-title {
+      font-size: 16px;
+    }
+  
+    .course-content ul li {
+      font-size: 13px;
+    }
+  }
+  
+  @media (max-width: 326px) {
+    .title {
+      font-size: 12px;
+    }
+  
+    .course-title {
+      font-size: 12px;
+    }
+  
+    .course-content ul li {
+      font-size: 10px;
+    }
+  }

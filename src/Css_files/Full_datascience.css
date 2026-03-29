@@ -1,0 +1,146 @@
+/* ===== BLUR BACKGROUND WHEN POPUP OPEN ===== */
+.blur-background {
+  filter: blur(5px);
+  transition: 0.3s ease;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ===== OVERLAY (ONLY CONTENT AREA BELOW NAVBAR) ===== */
+.overlay {
+  position: fixed;
+  top: 80px; /* 👈 adjust based on navbar height */
+  left: 0;
+  width: 100%;
+  height: calc(100vh - 80px);
+
+  background: rgba(0, 0, 0, 0.5);
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding: 20px 10px;
+  z-index: 999;
+  overflow-y: auto;
+}
+
+/* ===== SMALL FORM CONTAINER ===== */
+.form-container {
+  width: 100%;
+  max-width: 350px; /* 👈 smaller width */
+  background: blueviolet;
+
+  padding: 18px; /* 👈 reduced padding */
+  border-radius: 10px;
+
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  margin-top: 10px;
+
+  animation: popupSlide 0.3s ease;
+  position: relative;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes popupSlide {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ===== CLOSE BUTTON ===== */
+.close-btn {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  font-size: 16px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* ===== TITLE ===== */
+.form-title {
+  text-align: center;
+  font-size: 18px;
+  color: white;
+  margin-bottom: 12px;
+}
+
+/* ===== INPUT ===== */
+.form-input {
+  width: 100%;
+  padding: 8px; /* 👈 smaller */
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: none;
+  font-size: 13px;
+}
+
+/* ===== TEXTAREA ===== */
+.textarea-large {
+  height: 70px; /* 👈 reduced height */
+}
+
+/* ===== BUTTON ===== */
+.submit-btn {
+  width: 100%;
+  padding: 9px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: gray;
+}
+
+/* ===== FLOAT BUTTON ===== */
+.enroll-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 16px;
+  background: blueviolet;
+  color: white;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+/* ===== WHATSAPP ICON ===== */
+.whatsapp-icon {
+  position: fixed;
+  bottom: 75px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .overlay {
+    top: 70px;
+    height: calc(100vh - 70px);
+  }
+
+  .form-container {
+    max-width: 90%;
+    padding: 15px;
+  }
+}

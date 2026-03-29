@@ -1,0 +1,119 @@
+/* SECTION */
+.hiring-section {
+  padding: 70px 5%;
+  background: #f8f9fc;
+  text-align: center;
+}
+
+/* HEADING */
+.hiring-heading {
+  font-size: 32px;
+  font-weight: 700;
+  color: black;
+}
+
+.hiring-subtext {
+  font-size: 15px;
+  color: #555;
+  margin: 15px 0 40px;
+}
+
+/* MARQUEE CONTAINER */
+.marquee {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+/* MARQUEE CONTENT */
+.marquee-content {
+  display: flex;
+  gap: 40px;
+  animation: scroll 20s linear infinite;
+}
+
+/* COMPANY CARD */
+.company-card {
+  min-width: 150px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+/* LOGO */
+.company-card img {
+  height: 45px;
+  object-fit: contain;
+  filter: grayscale(10%);
+  transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.company-card:hover img {
+  filter: grayscale(0%);
+  transform: scale(1.1);
+}
+
+/* PAUSE ON HOVER */
+.marquee:hover .marquee-content {
+  animation-play-state: paused;
+}
+
+/* ANIMATION */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* RESPONSIVE */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .hiring-heading {
+    font-size: 26px;
+  }
+
+  .company-card {
+    min-width: 120px;
+  }
+
+  .company-card img {
+    height: 40px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .hiring-heading {
+    font-size: 22px;
+  }
+
+  .company-card {
+    min-width: 100px;
+    padding: 10px;
+  }
+
+  .company-card img {
+    height: 35px;
+  }
+}
+/* LOGO */
+.company-card img {
+  height: 45px;
+  object-fit: contain;
+  transition: 0.3s;
+}
+
+/* OPTIONAL HOVER EFFECT (no grayscale now) */
+.company-card:hover img {
+  transform: scale(1.08);
+}

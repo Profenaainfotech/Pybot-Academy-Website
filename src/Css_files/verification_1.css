@@ -1,0 +1,95 @@
+
+.verification-container {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .verification-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 10px;
+  }
+  
+  .verification-status {
+    font-size: 1.2rem;
+    color: gray;
+    font-weight: 600;
+    margin-bottom: 30px;
+  }
+  
+  .checkmark {
+    font-size: 1.5rem;
+    margin-left: 8px;
+  }
+  
+
+  .verification-table-wrapper {
+    overflow-x: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .verification-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+  }
+  
+  .verification-table thead {
+    background-color: blueviolet!important;
+    color: white;
+  }
+
+  .verfication-head{
+    background-color: #222!important;
+  }
+  
+  .verification-table th,
+  .verification-table td {
+    padding: 16px 20px;
+    border: 1px solid #ccc;
+    text-align: left;
+  }
+  
+  .verification-table th {
+    font-size: 16px;
+    font-weight: 700;
+    background-color: black!important;
+      }
+  
+  .verification-table td {
+    font-size: 15px;
+    color: #222;
+    background-color: #fff;
+  }
+  
+  @media (max-width: 768px) {
+    .verification-title {
+      font-size: 1.6rem;
+    }
+  
+    .verification-table th,
+    .verification-table td {
+      padding: 12px;
+      font-size: 14px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .verification-title {
+      font-size: 1.4rem;
+    }
+  
+    .verification-status {
+      font-size: 1rem;
+    }
+  
+    .verification-table {
+      min-width: 100%;
+    }
+  }
+  

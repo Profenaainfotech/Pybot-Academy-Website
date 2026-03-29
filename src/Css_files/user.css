@@ -1,0 +1,98 @@
+/* =========================
+   USER DASHBOARD
+========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(135deg, #eef2f7, #f8fafd);
+}
+
+.container {
+  width: 420px;
+  max-width: 95%;
+  margin: 90px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  text-align: center;
+}
+
+.container h2 {
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Buttons */
+.container button {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* View */
+.container button:nth-child(2) {
+  background: #28a745;
+  color: white;
+}
+
+.container button:nth-child(2):hover {
+  background: #1e7e34;
+}
+
+/* Download */
+.container button:nth-child(3) {
+  background: #ffc107;
+  color: #333;
+}
+
+.container button:nth-child(3):hover {
+  background: #e0a800;
+}
+
+/* Logout */
+.container button:last-child {
+  background: #dc3545;
+  color: white;
+}
+
+.container button:last-child:hover {
+  background: #b52a37;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .container {
+    margin: 60px auto;
+    padding: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    margin: 40px auto;
+    padding: 18px;
+  }
+
+  .container h2 {
+    font-size: 18px;
+  }
+
+  .container button {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

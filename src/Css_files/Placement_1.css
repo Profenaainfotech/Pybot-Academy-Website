@@ -1,0 +1,123 @@
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    color: #1a1a1a;
+  }
+  
+  .placement-container {
+    padding: 20px;
+    
+    background: #f3f8fd;
+  }
+  
+  .placement-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+  
+  .placement-text-section {
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+  }
+  
+  .placement-tag {
+    color: #000000;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+  }
+  
+  .placement-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+  
+  .placement-description {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 30px;
+    max-width: 100%;
+  }
+  
+  .placement-button {
+    background-color: blueviolet;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .placement-button:hover {
+    background-color: black;
+  }
+  
+  .placement-image-section {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .placement-image {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    object-fit: cover;
+  }
+  
+  @media (min-width: 768px) {
+    .placement-main {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      gap: 40px;
+      padding: 40px;
+    }
+  
+    .placement-text-section {
+      text-align: left;
+    }
+  
+    .placement-title {
+      font-size: 36px;
+    }
+  
+    .placement-description {
+      font-size: 18px;
+    }
+  
+    .placement-image-section {
+      position: relative;
+      top: -30px;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .placement-container {
+      padding: 60px;
+    }
+  
+    .placement-main {
+      gap: 60px;
+    }
+  
+    .placement-text-section {
+      max-width: 50%;
+    }
+  
+    .placement-image-section {
+      max-width: 50%;
+    }
+  }
+  

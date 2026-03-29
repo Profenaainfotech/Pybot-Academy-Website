@@ -1,0 +1,86 @@
+.why-pybot {
+  padding: 80px 20px;
+  background:linear-gradient(135deg,#eef3ff,#f7f9ff);
+}
+
+.why-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* HEADER */
+.why-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.why-header h2 {
+  font-size: 2.4rem;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.why-header p {
+  color: #64748b;
+  font-size: 1.05rem;
+}
+
+/* GRID */
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* CARD */
+.why-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  transition: 0.3s;
+  border: 1px solid #e5e7eb;
+}
+
+.why-card span {
+  font-size: 30px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.why-card h3 {
+  font-size: 1.2rem;
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.why-card p {
+  font-size: 0.95rem;
+  color: #64748b;
+}
+
+/* HOVER */
+.why-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* RESPONSIVE */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .why-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+}

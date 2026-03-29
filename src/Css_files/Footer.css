@@ -1,0 +1,315 @@
+.custom-footer {
+  /* background: linear-gradient(105deg, var(--primary-color), var(--secondary-color), var(--primary-color), var(--secondary-color)) !important; */
+  background-color: blueviolet !important;
+  color: white;
+  padding: 40px 20px;
+  
+}
+.custom-footer a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.custom-footer a:hover {
+  text-decoration: underline; 
+}
+
+
+.custom-footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.custom-footer-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.custom-footer-heading {
+  font-size: 18px;
+  font-weight: bold;
+  position: relative;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.custom-footer-heading::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 2px;
+  background-color: red;
+  transition: width 0.3s ease-in-out;
+}
+
+.custom-footer-heading:hover::after {
+  width: 100%;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin: 5px 0;
+  cursor: pointer;
+  transition: color 0.3s ease-in-out;
+}
+
+ul li:hover {
+  color: black;
+}
+
+.custom-social-icons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.custom-icon {
+  width: 30px;
+  height: 30px;
+  display: inline-block;
+  background-size: cover;
+  transition: transform 0.3s ease-in-out;
+}
+
+.custom-icon:hover {
+  transform: scale(1.2);
+}
+
+.facebook { background-image: url('https://img.icons8.com/ios-filled/30/ffffff/facebook.png'); }
+.linkedin { background-image: url('https://img.icons8.com/ios-filled/30/ffffff/linkedin.png'); }
+.youtube { background-image: url('https://img.icons8.com/ios-filled/30/ffffff/youtube.png'); }
+.instagram { background-image: url('https://img.icons8.com/ios-filled/30/ffffff/instagram.png'); }
+.twitter { background-image: url('https://img.icons8.com/ios-filled/30/ffffff/twitter.png'); }
+.twitch { background-image: url('https://img.icons8.com/ios-filled/30/ffffff/twitch.png'); }
+
+.custom-region-select {
+  background-color: #222;
+  color: white;
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  width: 100%;
+  margin-top: 10px;
+}
+
+
+.custom-footer {
+  background-color: #f8f8f8;
+  padding: 40px 20px;
+}
+
+.custom-footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.custom-footer-section {
+  flex: 1 1 200px;
+  margin: 20px;
+}
+
+.custom-footer-heading {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.custom-footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.custom-footer-section ul li {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: white;
+}
+
+.custom-social-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.custom-icon {
+  width: 24px;
+  height: 24px;
+  display: inline-block;
+  background-size: contain;
+}
+
+
+@media (max-width: 1024px) {
+  .custom-footer-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 20px;
+  }
+
+  .custom-footer-section {
+    width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  .custom-footer-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 20px;
+  }
+
+  .custom-footer-section {
+    width: 100%;
+  }
+}
+
+
+@media (max-width: 426px) {
+  .custom-footer-container {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(4, auto);
+    gap: 20px;
+  }
+
+  .custom-footer-section {
+    width: 100%;
+  }
+  .custom-footer {
+    /* padding: 30px 15px; */
+    padding-left: 20px;
+  }
+
+  .custom-footer-heading {
+    font-size: 16px;
+  }
+
+  .custom-footer-section ul li {
+    font-size: 13px;
+    
+  }
+
+  .custom-social-icons {
+    gap: 8px;
+  }
+}
+
+@media (max-width: 376px) {
+  .custom-footer {
+    padding: 20px 12px;
+  }
+
+  .custom-footer-heading {
+    font-size: 15px;
+    margin-top: -12px;
+  }
+
+  .custom-footer-section ul li {
+    font-size: 12px;
+  }
+
+  .custom-icon {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@media (max-width: 322px) {
+  .custom-footer {
+    padding: 20px 10px;
+  }
+
+  .custom-footer-heading {
+    font-size: 14px;
+  }
+
+  .custom-footer-section ul li {
+    font-size: 11px;
+  }
+
+  .custom-social-icons {
+    gap: 6px;
+  }
+
+  .custom-icon {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+
+@media (max-width: 426px) {
+  .custom-footer {
+    padding-bottom: 80px; 
+  }
+
+  .custom-footer-section ul li {
+    margin-bottom: 6px;
+  }
+}
+
+@media (max-width: 376px) {
+  .custom-footer {
+    padding-bottom: 80px; 
+  }
+
+  .custom-footer-section ul li {
+    margin-bottom: 25px;
+  }
+}
+
+@media (max-width: 322px) {
+  .custom-footer {
+    padding-bottom: 90px; 
+  }
+
+  .custom-footer-section ul li {
+    margin-bottom: 30px;
+  }
+}
+
+.custom-footer-bottom {
+  width: 100%;
+  text-align: center;
+  padding: 18px 10px;
+  margin-top: 40px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.02);
+
+  backdrop-filter: blur(5px);
+}
+
+/* Text style */
+.custom-footer-bottom p {
+  margin: 0;
+  font-size: 14px;
+  color: #bbb;
+  letter-spacing: 0.5px;
+}
+
+/* Hover effect (optional modern touch) */
+.custom-footer-bottom p:hover {
+  color: #00c6ff;
+  transition: 0.3s ease;
+}
+
+/* 📱 Mobile Optimization */
+@media (max-width: 768px) {
+  .custom-footer-bottom {
+    padding: 15px 8px;
+  }
+
+  .custom-footer-bottom p {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,88 @@
+
+.impact-section {
+    /* background-color: #f4f4f4; */
+    padding: 80px 20px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease;
+  }
+  
+  .impact-animate {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  .impact-heading {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 60px;
+    color: #333;
+  }
+  
+  .impact-highlight {
+    color: blueviolet;
+  }
+  
+ 
+  .impact-stats-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  
+  .impact-stat-box {
+    width: 200px;
+    max-width: 90%;
+  }
+  
+  .impact-stat-box h3 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .impact-subtitle {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #0a0a0a;
+  }
+  
+  .impact-description {
+    font-size: 0.95rem;
+    color: #375a63;
+  }
+  
+  .impact-color-teal {
+    color: #00bfa6;
+  }
+  
+  .impact-color-purple {
+    color: #8a5cf6;
+  }
+  
+  .impact-color-red {
+    color: #ff4f6d;
+  }
+  
+  .impact-color-yellow {
+    color: #fbbf24;
+  }
+
+  @media (max-width: 768px) {
+    .impact-heading {
+      font-size: 1.8rem;
+    }
+  
+    .impact-stats-container {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .impact-stat-box {
+      margin-bottom: 30px;
+    }
+  }
+  

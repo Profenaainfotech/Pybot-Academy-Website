@@ -1,0 +1,153 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6610f2;
+    --text-light: #ffffff;
+    --bg-dark: #1a1a1a;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+
+.service-work {
+    position: relative;
+    display: block;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.service-work img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease-in-out;
+}
+
+.service-work-vertical {
+    background: rgba(0, 0, 0, 0.6);
+    transition: background 0.5s ease-in-out;
+    display: flex;
+    align-items: flex-end;
+    padding: 20px;
+}
+
+.service-work-content .btn {
+    font-size: 1rem;
+    font-weight: 500;
+    transition: all 0.3s ease-in-out;
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.service-work-content .btn:hover {
+    background: var(--primary-color);
+    color: white;
+}
+
+
+.service-work:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.service-work:hover img {
+    transform: scale(1.1);
+}
+
+.service-work:hover .service-work-vertical {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.service-work {
+    animation: fadeInUp 0.8s ease-in-out;
+}
+
+
+@media (max-width: 1025px) {
+    .service-work-content span {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 769px) {
+    .service-work-content span {
+        font-size: 0.8rem;
+        padding: 8px 16px;
+    }
+}
+
+@media (max-width: 426px) {
+    .service-work {
+        margin: 10px auto;
+    }
+    .projects {
+        gap: 15px;
+       
+    }
+    
+    .project {
+        margin: 0; 
+        padding: 5px; 
+    }
+    
+    .service-work {
+        margin: 0 auto; 
+        display: block;
+    }
+
+    @media (max-width: 768px) {
+        .projects {
+            gap: 10px;
+        }
+    
+        .project {
+            padding: 3px;
+        }
+    }
+    
+    @media (max-width: 480px) {
+        .projects {
+            gap: 5px;
+        }
+    
+        .project {
+            padding: 2px;
+        }
+    }
+    
+}
+
+@media (max-width: 376px) {
+    .service-work-content p {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 322px) {
+    .service-work-content span {
+        font-size: 0.7rem;
+        padding: 6px 12px;
+    }
+}

@@ -1,0 +1,104 @@
+.custom1 {
+    position: relative;
+    overflow-x: hidden;
+  }
+  
+  .enroll-overlay-unique {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 10, 10, 0.7);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .enroll-container-unique {
+    background: blueviolet;
+    padding: 2rem;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 16px;
+    position: relative;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    z-index: 10000;
+  }
+  
+  .enroll-close-btn-unique {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    font-size: 22px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: white;
+  }
+  
+  .enroll-title-unique {
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    color: white;
+  }
+  
+  .enroll-input-unique {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+  }
+  
+  .enroll-textarea-unique {
+    min-height: 100px;
+    resize: vertical;
+  }
+  
+  .enroll-submit-btn-unique {
+    width: 100%;
+    padding: 14px;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  .enroll-submit-btn-unique:hover {
+    background-color: gray;
+  }
+  
+  .enroll-btn {
+    position: fixed;
+    bottom: 0px;
+    right: 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px;
+    cursor: pointer;
+    z-index: 500;
+  }
+  
+  .whatsapp-icon {
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    z-index: 500;
+    text-decoration: none;
+  }
+  
+  .whatsapp-icon-container {
+    background-color: #25d366;
+    padding: 10px;
+    border-radius: 50%;
+  }
+  

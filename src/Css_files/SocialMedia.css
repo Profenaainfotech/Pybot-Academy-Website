@@ -1,0 +1,83 @@
+/* ================= CONTAINER ================= */
+.social-bar {
+  position: fixed;
+  top: 50%;
+  right: 20px; /* 🔥 gap from right */
+  transform: translateY(-50%);
+
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  z-index: 9999;
+}
+
+/* ================= ICON STYLE ================= */
+.social-bar a {
+  width: 45px;
+  height: 45px;
+
+  background: #000; /* 🔥 black bg */
+  color: #fff;      /* 🔥 white icon */
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+
+  border-radius: 50%; /* 🔥 round */
+  border: 2px solid transparent;
+
+  transition: all 0.3s ease;
+}
+
+/* ICON SIZE */
+.social-bar a svg {
+  font-size: 18px;
+}
+
+/* ================= HOVER ================= */
+.social-bar a:hover {
+  background: #000; /* keep same */
+  color: #fff;
+
+  border: 2px solid #00d9ff; /* 🔥 blue border only */
+  transform: translateX(-5px);
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .social-bar {
+    right: 15px;
+    gap: 12px;
+  }
+
+  .social-bar a {
+    width: 40px;
+    height: 40px;
+  }
+
+  .social-bar a svg {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .social-bar {
+    right: 10px;
+    gap: 10px;
+  }
+
+  .social-bar a {
+    width: 36px;
+    height: 36px;
+  }
+
+  .social-bar a svg {
+    font-size: 14px;
+  }
+}

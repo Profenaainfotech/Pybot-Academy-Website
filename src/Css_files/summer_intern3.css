@@ -1,0 +1,128 @@
+body {
+  margin: 0 !important;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
+  background-color: #fff !important;
+  color: #111 !important;
+}
+
+/* ===== SECTION BACKGROUND ===== */
+.internship-container {
+  padding: 90px 8%;
+  background: #f8fafc;
+  display: flex;
+  justify-content: center;
+}
+
+/* ===== INNER CARD ===== */
+.internship-container {
+  flex-direction: column;
+  align-items: center;
+}
+
+/* CARD */
+.internship-container::before {
+  content: "";
+  position: absolute;
+}
+
+/* CONTENT BOX */
+.internship-container > * {
+  max-width: 850px;
+  width: 100%;
+}
+
+/* HEADING */
+.internship-heading {
+  font-size: 36px;
+  font-weight: 700;
+  color: #0f172a;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* INTRO */
+.internship-intro {
+  font-size: 16px;
+  color: #475569;
+  line-height: 1.8;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* SUBHEADING */
+.internship-subheading {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 15px;
+}
+
+/* LIST */
+.internship-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+/* LIST ITEM */
+.internship-list li {
+  background: #ffffff;
+  padding: 15px 18px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  font-size: 15px;
+  color: #475569;
+  line-height: 1.6;
+  border-left: 4px solid blueviolet;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.04);
+}
+
+/* STRONG TEXT */
+.internship-list li strong {
+  color: #0f172a;
+}
+
+/* CONCLUSION */
+.internship-conclusion {
+  font-size: 15px;
+  color: #475569;
+  line-height: 1.8;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* TABLET */
+@media (max-width: 768px) {
+  .internship-heading {
+    font-size: 28px;
+  }
+
+  .internship-intro {
+    font-size: 14px;
+  }
+
+  .internship-list li {
+    font-size: 14px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .internship-container {
+    padding: 60px 15px;
+  }
+
+  .internship-heading {
+    font-size: 22px;
+  }
+
+  .internship-subheading {
+    font-size: 16px;
+  }
+
+  .internship-list li {
+    padding: 12px;
+  }
+}

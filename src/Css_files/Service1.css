@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+.Services {
+  font-family: 'Poppins', sans-serif;
+  color: white;
+}
+.Services {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+  color: white;
+}
+
+.Services h2,
+.Services h3,
+.Services p {
+  color: white !important; 
+  font-family: "Poppins", Sans-serif;
+}
+
+  
+.service-card {
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  }
+  
+  .service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  }
+  
+  @media (max-width: 426px) {
+    .service-wrapper {
+      margin-top: -100px !important;
+    }
+  }
+  
+  @media (max-width: 376px) {
+    .service-wrapper {
+      margin-top: -100px !important;
+    }
+    .Services {
+      margin-top: -30px;
+     }
+     
+  }
+  
+  @media (max-width: 322px) {
+    .service-wrapper {
+      margin-top: -150px !important;
+      
+    }
+    .Services {
+     margin-top: -30px;
+    }
+    
+  }
+ .Services{
+    /* background: linear-gradient(105deg, var(--secondary-color), var(--primary-color), var(--secondary-color)); */
+    /* background: linear-gradient(105deg  , var(--secondary-color),  var(--secondary-color), var(--secondary-color)) !important; */
+    background-color: blueviolet;
+ } 
+ .Services {
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+    border-radius: 15px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  }
+  
+  
+  
